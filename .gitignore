@@ -1,4 +1,4 @@
-# Keil 编译产物
+# Keil5 编译产物
 *.o
 *.axf
 *.hex
@@ -14,7 +14,7 @@ Listings/
 DebugConfig/
 RTE/
 
-# Keil 个人配置
+# Keil5 个人配置
 *.uvguix.*
 *.uvoptx
 
